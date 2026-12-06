@@ -1,2 +1,2 @@
-# conky-web-cam
-Conky web-cam widget
+# Conky web cam
+Conky web-cam widget.
